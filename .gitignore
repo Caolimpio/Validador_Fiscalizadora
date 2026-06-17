@@ -1,0 +1,6 @@
+# crie o arquivo .gitignore com este conteúdo
+echo "__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store" > .gitignore

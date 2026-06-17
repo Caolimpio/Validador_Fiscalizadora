@@ -1,0 +1,47 @@
+/* ===== Padrão de cores Via Appia Concessões ===== */
+:root{
+  --verde:#1b5d5d;
+  --laranja:#ff5400;
+  --branco:#ffffff;
+}
+
+/* Cabeçalho */
+.app-header{
+  background:var(--verde);
+  color:var(--branco);
+  padding:22px 28px;
+  border-radius:14px;
+  margin-bottom:22px;
+  box-shadow:0 4px 14px rgba(27,93,93,.25);
+}
+.app-header h1{ margin:0; font-size:26px; font-weight:700; }
+.app-header p{ margin:6px 0 0; opacity:.9; font-size:14px; }
+
+/* Badge do tipo de relatório */
+.badge{
+  display:inline-block; background:var(--laranja); color:var(--branco);
+  padding:4px 14px; border-radius:20px; font-weight:600; font-size:13px;
+}
+
+/* Cards de métrica */
+.metric-card{
+  background:var(--branco); border:1px solid #e3eaea; border-left:6px solid var(--laranja);
+  border-radius:12px; padding:16px 20px; box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+.metric-card .v{ font-size:30px; font-weight:800; color:var(--verde); }
+.metric-card .l{ font-size:13px; color:#5a7373; text-transform:uppercase; letter-spacing:.5px;}
+
+/* Botões */
+.stButton>button, .stDownloadButton>button{
+  background:var(--laranja); color:var(--branco); border:none;
+  border-radius:10px; font-weight:700; padding:10px 20px;
+}
+.stButton>button:hover, .stDownloadButton>button:hover{
+  background:#e64c00; color:var(--branco);
+}
+
+/* Caixa do e-mail */
+.email-box{
+  background:#f2f6f6; border:1px dashed var(--verde); border-radius:12px;
+  padding:18px 22px; color:#143f3f; white-space:pre-wrap; font-size:14px;
+}
